@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Vanidosas Joyería — Joyería artesanal en oro 18K y 22K. Piezas únicas creadas a mano desde 1987. Atelier en Bogotá.">
+    <meta property="og:title" content="Vanidosas Joyería — Joyería Fina para Mujer">
+    <meta property="og:description" content="Cada pieza nace de manos artesanas que transforman el oro más fino en obras para los momentos más íntimos de tu vida.">
+    <meta property="og:type" content="website">
+    <title>Vanidosas Joyería — Joyería Fina para Mujer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Didact+Gothic&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="images/maison-hero-01-1600.webp" fetchpriority="high">
+    <link rel="preload" as="image" href="images/maison-hero-02-1600.webp">
+    <link rel="preload" as="image" href="images/maison-hero-03-1600.webp">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+    <link rel="stylesheet" href="templatemo-maison-style.css">
+</head>
+<body>
+
+<!-- Cursor personalizado (solo desktop) -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+
+<!-- ═══════════ LOADER — ANILLO DE JOYERÍA ═══════════ -->
+<div class="luxury-loader" id="luxuryLoader">
+    <div class="loader-scene">
+        <!-- Anillo SVG animado -->
+      <div class="loader-diamond-wrap">
+  <svg class="loader-diamond-svg" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Rombo exterior que se traza -->
+    <polygon class="ld-outer"
+      points="40,4 76,40 40,76 4,40"
+      stroke="url(#lg1)" stroke-width="0.8" fill="none"/>
+    <!-- Rombo interior -->
+    <polygon class="ld-inner"
+      points="40,18 62,40 40,62 18,40"
+      stroke="url(#lg2)" stroke-width="0.6" fill="none"/>
+    <!-- Punto central -->
+    <circle class="ld-dot" cx="40" cy="40" r="2.5" fill="#C09040"/>
+    <!-- Cruz de destellos -->
+    <line class="ld-dot" x1="40" y1="33" x2="40" y2="28" stroke="#D4AA6A" stroke-width="0.7"/>
+    <line class="ld-dot" x1="40" y1="47" x2="40" y2="52" stroke="#D4AA6A" stroke-width="0.7"/>
+    <line class="ld-dot" x1="33" y1="40" x2="28" y2="40" stroke="#D4AA6A" stroke-width="0.7"/>
+    <line class="ld-dot" x1="47" y1="40" x2="52" y2="40" stroke="#D4AA6A" stroke-width="0.7"/>
+    <defs>
+      <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#7A5420"/>
+        <stop offset="50%" stop-color="#D4AA6A"/>
+        <stop offset="100%" stop-color="#7A5420"/>
+      </linearGradient>
+      <linearGradient id="lg2" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#9A7030"/>
+        <stop offset="100%" stop-color="#E8D5A8"/>
+      </linearGradient>
+    </defs>
+  </svg>
+</div>
+        <p class="loader-brand">Vanidosas <em>Joyería</em></p>
+        <div class="loader-progress"><span class="loader-fill" id="loaderFill"></span></div>
+        <p class="loader-sub">Preparando tu experiencia…</p>
+    </div>
+</div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header" id="header">
+    <div class="container">
+        <div class="header-inner">
+            <a href="#" class="logo">Vanidosas <em>Joyería</em></a>
+
+            <!-- Nav desktop con fondo frosted glass propio -->
+            <nav class="nav-main" id="navMain">
+                <a href="#collections" class="nav-link">Colecciones</a>
+                <a href="#story" class="nav-link">Nuestra Historia</a>
+                <a href="#craftsmanship" class="nav-link">Artesanía</a>
+                <a href="#contact" class="nav-link">Visítanos</a>
+                <a href="https://wa.me/573128617338" class="nav-cta" target="_blank" rel="noopener">
+                    <span class="btn-shimmer"></span>
+                    <span>Recibe Asesoría Personalizada</span>
+                </a>
+
+                
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- ═══════════ MOBILE NAV ═══════════ -->
+<div class="mobile-overlay" id="mobileOverlay"></div>
+<nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Cerrar menú">
+        <span></span><span></span>
+    </button>
+    <div class="mobile-nav-logo">Vanidosas <em>Joyería</em></div>
+    <ul class="mobile-nav-links">
+        <li><a href="#collections">Colecciones</a></li>
+        <li><a href="#story">Nuestra Historia</a></li>
+        <li><a href="#craftsmanship">Artesanía</a></li>
+        <li><a href="#contact">Visítanos</a></li>
+    </ul>
+    <div class="mobile-nav-cta">
+        <a href="https://wa.me/573128617338" class="nav-cta" target="_blank" rel="noopener">
+            <span class="btn-shimmer"></span>
+            <span>Recibe Asesoría Personalizada</span>
+        </a>
+    </div>
+    <div class="mobile-nav-deco">
+        <svg viewBox="0 0 120 120" fill="none"><circle cx="60" cy="60" r="55" stroke="rgba(192,144,64,0.08)" stroke-width="1"/><circle cx="60" cy="60" r="40" stroke="rgba(192,144,64,0.05)" stroke-width="1"/></svg>
+    </div>
+</nav>
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero" id="hero">
+    <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+    <div class="hero-bg-3d">
+        <div class="bg-plane plane-1"></div>
+        <div class="bg-plane plane-2"></div>
+        <div class="bg-plane plane-3"></div>
+    </div>
+
+<!-- Columna izquierda: contenido textual -->
+<div class="hero-content" id="heroContent">
+    <p class="text-label hero-tagline">Vanidosas Joyería • Desde 2024</p>
+
+    <h1 class="hero-title">
+        <span class="line-1">Accesorios que</span>
+        <em class="line-2">Te Hacen Brillar</em>
+    </h1>
+
+    <p class="hero-description">
+        Porque los pequeños detalles hacen la diferencia. Descubre aretes, collares y accesorios diseñados para resaltar tu esencia y acompañarte en cada momento especial.
+    </p>
+
+    <div class="hero-actions">
+        <a href="#collections" class="btn-primary btn-hero">
+            <span class="btn-shimmer"></span>
+            <span class="btn-text">Ver Colección</span>
+            <span class="btn-arrow">→</span>
+        </a>
+
+        <a href="#story" class="btn-ghost">
+            <span>Nuestra Historia</span>
+            <svg width="20" height="12" viewBox="0 0 20 12">
+                <path d="M0 6h18M13 1l5 5-5 5"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      fill="none"/>
+            </svg>
+        </a>
+    </div>
+
+    <div class="hero-badge-3d" id="heroBadge">
+        <div class="badge-ring badge-ring-1"></div>
+        <div class="badge-ring badge-ring-2"></div>
+        <div class="badge-ring badge-ring-3"></div>
+        <span class="badge-text">Diseños Únicos</span>
+    </div>
+</div>
+
+
+    <!-- Columna derecha: imagen -->
+    <div class="hero-visual">
+        <div class="hero-slides-wrapper" id="heroSlides">
+            <div class="hero-slide active" data-title="Colección Serpentina" data-price="Desde $2.400">
+                <img src="images/maison-hero-01-1024.webp" alt="Colección Serpentina" loading="eager" decoding="async" fetchpriority="high" srcset="images/maison-hero-01-640.webp 640w, images/maison-hero-01-1024.webp 1024w, images/maison-hero-01-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw">
+                <div class="slide-glow"></div>
+            </div>
+            <div class="hero-slide" data-title="Colgante Aurora" data-price="Desde $4.850">
+                <img src="images/maison-hero-02-1024.webp" alt="Colgante Aurora" loading="eager" decoding="async" fetchpriority="high" srcset="images/maison-hero-02-640.webp 640w, images/maison-hero-02-1024.webp 1024w, images/maison-hero-02-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw">
+                <div class="slide-glow"></div>
+            </div>
+            <div class="hero-slide" data-title="Anillos Heritage" data-price="Desde $3.200">
+                <img src="images/maison-hero-03-1024.webp" alt="Anillos Heritage" loading="eager" decoding="async" fetchpriority="high" srcset="images/maison-hero-03-640.webp 640w, images/maison-hero-03-1024.webp 1024w, images/maison-hero-03-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw">
+                <div class="slide-glow"></div>
+            </div>
+        </div>
+
+        <!-- Tarjeta flotante de colección -->
+        <div class="hero-collection-card" id="heroCard">
+            <div class="card-line"></div>
+            <p class="card-label">Colección Activa</p>
+            <p class="card-title" id="heroTitle">Colección Serpentina</p>
+            <p class="card-price" id="heroPrice">Desde $2.400</p>
+            <div class="card-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+
+        <div class="hero-corner-ornament">
+            <svg viewBox="0 0 80 80" fill="none">
+                <path d="M2 2L38 2L38 38" stroke="#C9A96E" stroke-width="1.5"/>
+                <path d="M78 78L42 78L42 42" stroke="#C9A96E" stroke-width="1.5"/>
+                <circle cx="40" cy="40" r="6" stroke="#C9A96E" stroke-width="1" fill="none"/>
+                <path d="M40 34L40 28M40 46L40 52M34 40L28 40M46 40L52 40" stroke="#C9A96E" stroke-width="0.8"/>
+            </svg>
+        </div>
+    </div>
+
+    <div class="scroll-indicator" id="scrollIndicator">
+        <div class="scroll-line"></div>
+        <span>Desplazarse</span>
+    </div>
+</section>
+
+<!-- ═══════════ MARQUEE ═══════════ -->
+<div class="marquee-ribbon">
+    <div class="marquee-track">
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Accesorios exclusivos</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Piezas únicas </span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Elegancia en cada detalle</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Diseños en tendencia</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Estilo para cada ocasión</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Estás hecha para brillar</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Envío asegurado</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Accesorios exclusivos</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Piezas únicas</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Elegancia en cada detalle</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Diseños en tendencia</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Estilo para cada ocasión</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Estás hecha para brillar</span>
+        <span class="marquee-item"><span class="marquee-diamond">◆</span> Envío asegurado</span>
+
+
+    </div>
+</div>
+
+
+<!-- ═══════════ FEATURED PIECE ═══════════ -->
+
+<section class="featured-piece reveal-section" id="featured">
+    <div class="container">
+        <div class="featured-grid">
+            <div class="featured-image-wrapper" id="featuredImgWrap">
+                <div class="frame-3d" id="frame3d">
+                    <div class="frame-corner fc-tl"></div>
+                    <div class="frame-corner fc-tr"></div>
+                    <div class="frame-corner fc-bl"></div>
+                    <div class="frame-corner fc-br"></div>
+                    <div class="featured-image">
+                        <img src="images/maison-hero-02-1024.webp" alt="Aretes Elegance" id="featuredImg" loading="lazy" decoding="async" srcset="images/maison-hero-02-640.webp 640w, images/maison-hero-02-1024.webp 1024w, images/maison-hero-02-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw">
+                        <div class="image-shimmer"></div>
+                    </div>
+                </div>
+            <div class="featured-badge">
+                <span class="badge-glow"></span>Más Vendido
+            </div>
+
+            <div class="price-tag-3d">
+                <span class="pt-amount">$17.900</span>
+                <span class="pt-label">Disponibles</span>
+            </div>
+        </div>
+
+        <div class="featured-content">
+            <p class="text-label featured-label">Selección Destacada</p>
+
+            <h2 class="featured-title">
+                Colgante<br><em>Elegance</em>
+            </h2>
+
+            <p class="featured-description">
+                Un diseño sofisticado que aporta brillo, personalidad y elegancia a cualquier ocasión. La elección perfecta para mujeres que aman destacar a través de los pequeños detalles.
+            </p>
+
+            <div class="variants-selector">
+                <p class="variants-label">Color</p>
+
+                <div class="variants-options">
+                    <button class="variant-btn active" data-label="Dorado" style="--vc:#C09040">
+                        <span class="variant-dot"></span>
+                    </button>
+
+                    <button class="variant-btn" data-label="Plateado" style="--vc:#D8D0C0">
+                        <span class="variant-dot"></span>
+                    </button>
+
+                    <button class="variant-btn" data-label="Rose Gold" style="--vc:#C8927A">
+                        <span class="variant-dot"></span>
+                    </button>
+                </div>
+
+                <p class="variant-selected-label">Dorado</p>
+            </div>
+
+            <div class="featured-details">
+                <div class="detail-row">
+                    <span class="detail-label">Estilo</span>
+                    <span class="detail-value">Elegante y versátil</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Ocasión</span>
+                    <span class="detail-value">Uso diario y eventos</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Disponibilidad</span>
+                    <span class="detail-value">Lista para envío</span>
+                </div>
+            </div>
+
+            <p class="featured-price">$17.900</p>
+
+            <a href="#contact" class="btn-primary btn-featured">
+                <span class="btn-shimmer"></span>
+                <span class="btn-text">Consultar Disponibilidad</span>
+                <span class="btn-arrow">→</span>
+            </a>
+        </div>
+    </div>
+</div>
+```
+
+</section>
+
+    
+</section>
+
+<!-- ═══════════ COLLECTIONS ═══════════ -->
+<section class="collections reveal-section" id="collections">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-header-left">
+                <h2 class="section-title">Nuestras <em>Colecciones</em></h2>
+                <p class="section-subtitle">Piezas creadas para cada capítulo de tu historia</p>
+            </div>
+            <a href="#" class="btn-ghost"><span>Ver Todas</span><svg width="20" height="12" viewBox="0 0 20 12"><path d="M0 6h18M13 1l5 5-5 5" stroke="currentColor" stroke-width="1" fill="none"/></svg></a>
+        </div>
+        <div class="collections-grid">
+            <div class="collection-item coll-large" data-tilt>
+                <div class="collection-image"><img src="images/maison-hero-03-1024.webp" alt="Nupcial" loading="lazy" decoding="async" srcset="images/maison-hero-03-640.webp 640w, images/maison-hero-03-1024.webp 1024w, images/maison-hero-03-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 33vw"><div class="coll-overlay-gradient"></div></div>
+                <div class="collection-overlay"><div class="coll-tag">24 piezas</div><h3 class="collection-name">Nupcial</h3><div class="coll-cta"><span>Explorar</span><svg width="16" height="10" viewBox="0 0 16 10"><path d="M0 5h14M9 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></div></div>
+            </div>
+            <div class="collection-item" data-tilt>
+                <div class="collection-image"><img src="images/maison-doree-01-1024.webp" alt="Elegancia cotidiana" loading="lazy" decoding="async" srcset="images/maison-doree-01-640.webp 640w, images/maison-doree-01-1024.webp 1024w, images/maison-doree-01-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 33vw"><div class="coll-overlay-gradient"></div></div>
+                <div class="collection-overlay"><div class="coll-tag">36 piezas</div><h3 class="collection-name">Elegancia Cotidiana</h3><div class="coll-cta"><span>Explorar</span><svg width="16" height="10" viewBox="0 0 16 10"><path d="M0 5h14M9 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></div></div>
+            </div>
+            <div class="collection-item" data-tilt>
+                <div class="collection-image"><img src="images/maison-doree-02-1024.webp" alt="Declaración" loading="lazy" decoding="async" srcset="images/maison-doree-02-640.webp 640w, images/maison-doree-02-1024.webp 1024w, images/maison-doree-02-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 33vw"><div class="coll-overlay-gradient"></div></div>
+                <div class="collection-overlay"><div class="coll-tag">18 piezas</div><h3 class="collection-name">Declaración</h3><div class="coll-cta"><span>Explorar</span><svg width="16" height="10" viewBox="0 0 16 10"><path d="M0 5h14M9 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></div></div>
+            </div>
+            <div class="collection-item" data-tilt>
+                <div class="collection-image"><img src="images/maison-doree-03-1024.webp" alt="Heritage" loading="lazy" decoding="async" srcset="images/maison-doree-03-640.webp 640w, images/maison-doree-03-1024.webp 1024w, images/maison-doree-03-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 33vw"><div class="coll-overlay-gradient"></div></div>
+                <div class="collection-overlay"><div class="coll-tag">12 piezas</div><h3 class="collection-name">Heritage</h3><div class="coll-cta"><span>Explorar</span><svg width="16" height="10" viewBox="0 0 16 10"><path d="M0 5h14M9 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></div></div>
+            </div>
+            <div class="collection-item" data-tilt>
+                <div class="collection-image"><img src="images/maison-doree-04-1024.webp" alt="Diseño a medida" loading="lazy" decoding="async" srcset="images/maison-doree-04-640.webp 640w, images/maison-doree-04-1024.webp 1024w, images/maison-doree-04-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 33vw"><div class="coll-overlay-gradient"></div></div>
+                <div class="collection-overlay"><div class="coll-tag">Piezas únicas</div><h3 class="collection-name">Diseño a Medida</h3><div class="coll-cta"><span>Explorar</span><svg width="16" height="10" viewBox="0 0 16 10"><path d="M0 5h14M9 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ STORY ═══════════ -->
+<section class="story reveal-section" id="story">
+    <canvas class="story-canvas" id="storyCanvas"></canvas>
+    <div class="container">
+        <div class="story-grid">
+            <div class="story-content">
+                <p class="text-label story-label">Nuestra Historia</p>
+                <h2 class="story-title">Una Marca Creada Para<br><em>Hacerte Brillar</em></h2>
+                <p class="story-text">Vanidosas Joyería nació el 2 de noviembre de 2024 en Popayán, Cauca, gracias a la visión de Helen Arias. Lo que comenzó como un pequeño emprendimiento impulsado por la pasión por la moda y los accesorios, pronto se convirtió en una marca con un propósito claro: ayudar a cada mujer a expresar su esencia a través de detalles únicos y llenos de estilo.</p>
+                <p class="story-text">Las primeras ventas llegaron entre familiares, vecinos y personas cercanas que confiaron en el proyecto desde sus inicios. Con el tiempo, la calidad de cada pieza, la atención a los detalles y una identidad enfocada en la elegancia, la exclusividad y la autenticidad permitieron que la comunidad de Vanidosas siguiera creciendo.</p>
+                <p class="story-text">Hoy seguimos seleccionando cuidadosamente cada accesorio con la misma ilusión con la que todo comenzó. Porque creemos que los pequeños detalles tienen el poder de transformar un look, elevar la confianza y recordarte que siempre estás hecha para brillar.</p>
+                <div class="story-signature">
+                    <div class="sig-line"></div>
+                    <p class="signature-name">Helen Arias</p>
+                    <p class="signature-title">Fundadora de Vanidosas Joyería</p>
+                </div>
+            </div>
+            <div class="story-images">
+                <div class="story-image story-img-1" data-tilt data-tilt-dark>
+                    <img src="images/image-1024.webp" alt="Detalle artesanía" loading="lazy" decoding="async" srcset="images/image-640.webp 640w, images/image-1024.webp 1024w, images/image-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 45vw">
+                    <div class="story-img-overlay"></div>
+                </div>
+                <div class="story-image story-img-2" data-tilt data-tilt-dark>
+                    <img src="images/maison-doree-06-1024.webp" alt="Orfebre trabajando" loading="lazy" decoding="async" srcset="images/maison-doree-06-640.webp 640w, images/maison-doree-06-1024.webp 1024w, images/maison-doree-06-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 45vw">
+                    <div class="story-img-overlay"></div>
+                </div>
+                <div class="year-badge-3d"><span class="year-num">2024</span><span class="year-label">Est.</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ CRAFTSMANSHIP ═══════════ -->
+<section class="craftsmanship reveal-section" id="craftsmanship">
+    <div class="container">
+        <div class="craft-grid">
+            <div class="craft-content">
+                <p class="text-label">Nuestra Esencia</p>
+
+                <h2 class="craft-title">
+                    Detalles que Inspiran,<br><em>Estilo que Destaca</em>
+                </h2>
+
+                <p class="craft-text">
+                    En Vanidosas Joyería creemos que los pequeños detalles tienen el poder de transformar la forma en que te sientes. Por eso seleccionamos cuidadosamente cada accesorio, buscando diseños que reflejen elegancia, personalidad y las últimas tendencias para acompañarte en cada momento especial.
+                </p>
+
+                <ul class="craft-list">
+                    <li><span class="craft-icon">✦</span>Accesorios cuidadosamente seleccionados</li>
+                    <li><span class="craft-icon">✦</span>Diseños inspirados en las últimas tendencias</li>
+                    <li><span class="craft-icon">✦</span>Elegancia y versatilidad para cada ocasión</li>
+                    <li><span class="craft-icon">✦</span>Atención especial a cada detalle</li>
+                </ul>
+
+                <a href="#collections" class="btn-primary">
+                    <span class="btn-shimmer"></span>
+                    <span class="btn-text">Explorar Colección</span>
+                    <span class="btn-arrow">→</span>
+                </a>
+            </div>
+
+            <div class="craft-visual">
+                <div class="craft-image-wrapper" id="craftImgWrap" data-tilt>
+                    <div class="craft-image">
+                            <img src="images/maison-doree-07-1024.webp"
+                             alt="Colección Vanidosas Joyería"
+                             loading="lazy"
+                                decoding="async"
+                                srcset="images/maison-doree-07-640.webp 640w, images/maison-doree-07-1024.webp 1024w, images/maison-doree-07-1600.webp 1600w"
+                                sizes="(max-width: 900px) 100vw, 50vw">
+                    </div>
+
+                    <div class="craft-frame">
+                        <span class="cf-top"></span>
+                        <span class="cf-right"></span>
+                        <span class="cf-bottom"></span>
+                        <span class="cf-left"></span>
+                    </div>
+                </div>
+
+                <div class="craft-stats-3d" id="craftStats">
+                    <div class="stat-card" data-count="24">
+                        <div class="stat-inner">
+                            <p class="stat-number">0</p>
+                            <p class="stat-label"> Atención 24/7</p>
+                        </div>
+                        <div class="stat-glow"></div>
+                    </div>
+
+                    <div class="stat-card" data-count="100" data-suffix="%">
+                        <div class="stat-inner">
+                            <p class="stat-number">0</p>
+                            <p class="stat-label">Pasión por los Detalles</p>
+                        </div>
+                        <div class="stat-glow"></div>
+                    </div>
+
+                    <div class="stat-card" data-count="500" data-suffix="+">
+                        <div class="stat-inner">
+                            <p class="stat-number">0</p>
+                            <p class="stat-label">Clientes Satisfechas</p>
+                        </div>
+                        <div class="stat-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    
+</section>
+
+<!-- ═══════════ TESTIMONIALS ═══════════ -->
+
+<section class="testimonials reveal-section">
+    <div class="testimonials-bg-pattern"></div>
+
+<div class="container">
+
+    <div class="testimonials-header">
+        <p class="text-label" style="justify-content:center">Historias de Clientas</p>
+
+        <h2 class="testimonials-title">
+            Mujeres que <em>Brillan</em>
+        </h2>
+
+        <p class="testimonials-subtitle">
+            Descubre lo que nuestras clientas opinan sobre su experiencia con Vanidosas Joyería.
+        </p>
+    </div>
+
+    <div class="testimonials-grid">
+
+        <div class="testimonial-card" data-tilt>
+            <div class="tcard-accent"></div>
+            <div class="tcard-quote">"</div>
+
+            <div class="testimonial-stars">★★★★★</div>
+
+            <p class="testimonial-text">
+                Me encantaron los aretes. Son exactamente como se ven en las fotos y llegaron súper rápido. Cada vez que los uso recibo cumplidos.
+            </p>
+
+            <div class="testimonial-author">
+                <div class="testimonial-avatar">
+                    <img src="images/avatar-01.jpg" alt="Valentina R." loading="lazy">
+                    <div class="avatar-ring"></div>
+                </div>
+
+                <div class="testimonial-info">
+                    <p class="testimonial-name">Valentina R.</p>
+                    <p class="testimonial-detail">Popayán, Cauca</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonial-card" data-tilt>
+            <div class="tcard-accent"></div>
+            <div class="tcard-quote">"</div>
+
+            <div class="testimonial-stars">★★★★★</div>
+
+            <p class="testimonial-text">
+                La atención fue excelente desde el primer momento. Me ayudaron a elegir el accesorio perfecto y la calidad superó mis expectativas.
+            </p>
+
+            <div class="testimonial-author">
+                <div class="testimonial-avatar">
+                    <img src="images/avatar-02.jpg" alt="Laura M." loading="lazy">
+                    <div class="avatar-ring"></div>
+                </div>
+
+                <div class="testimonial-info">
+                    <p class="testimonial-name">Laura M.</p>
+                    <p class="testimonial-detail">Cliente Verificada</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonial-card" data-tilt>
+            <div class="tcard-accent"></div>
+            <div class="tcard-quote">"</div>
+
+            <div class="testimonial-stars">★★★★★</div>
+
+            <p class="testimonial-text">
+                Lo que más me gusta de Vanidosas es que siempre encuentro accesorios diferentes y elegantes. Son esos pequeños detalles que hacen especial cualquier outfit.
+            </p>
+
+            <div class="testimonial-author">
+                <div class="testimonial-avatar">
+                    <img src="images/avatar-03.jpg" alt="Mariana C." loading="lazy">
+                    <div class="avatar-ring"></div>
+                </div>
+
+                <div class="testimonial-info">
+                    <p class="testimonial-name">Mariana C.</p>
+                    <p class="testimonial-detail">Compradora Frecuente</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- ═══════════ CONTACT ═══════════ -->
+<section class="contact reveal-section" id="contact">
+    <div class="contact-deco-left"></div>
+<!-- ═══════════ CONTACT ═══════════ -->
+
+<section class="contact reveal-section" id="contact">
+    <div class="contact-deco-left"></div>
+<div class="container">
+    <div class="contact-grid">
+        <div class="contact-content">
+<p class="text-label">Contáctanos</p>
+            <h2 class="contact-title">
+                Estamos Aquí Para<br><em>Ayudarte</em>
+            </h2>
+
+            <p class="contact-text">
+                ¿Tienes alguna pregunta sobre nuestros accesorios o necesitas ayuda para elegir la pieza perfecta? Estaremos encantadas de asesorarte. Contáctanos y descubre por qué cada detalle puede hacer la diferencia.
+            </p>
+
+            <div class="contact-details">
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 13.5C13.933 13.5 15.5 11.933 15.5 10C15.5 8.067 13.933 6.5 12 6.5C10.067 6.5 8.5 8.067 8.5 10C8.5 11.933 10.067 13.5 12 13.5Z" stroke="currentColor" stroke-width="1.2"/>
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7Z" stroke="currentColor" stroke-width="1.2"/>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <p class="contact-item-label">Ubicación</p>
+                        <p class="contact-item-value">
+                            Tienda Online<br>
+                            Popayán, Cauca, Colombia
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.2"/>
+                            <path d="M12 7v5l3 3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <p class="contact-item-label">Horario de Atención</p>
+                        <p class="contact-item-value">
+                            Lunes – Domingo<br>
+                            Atención vía WhatsApp
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 4h4l2 5-2.5 1.5c1.4 2.8 3.7 5.1 6.5 6.5L17 15l5 2v4c0 1.1-.9 2-2 2C7.6 23 1 16.4 1 8c0-1.1.9-2 2-2h2Z" stroke="currentColor" stroke-width="1.2"/>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <p class="contact-item-label">Contacto</p>
+                        <p class="contact-item-value">
+                            <a href="tel:+573128617338">+57 312 861 7338</a><br>
+                            <a href="https://instagram.com/vanidadosas.joyeria" target="_blank">@vanidadosas.joyeria</a>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+ 
+</section>
+
+<div class="contact-form-wrapper">
+
+<div class="form-header">
+    <div class="form-ornament">
+        <svg viewBox="0 0 60 20" fill="none">
+            <path d="M0 10h20M40 10h20M30 2l4 8-4 8-4-8z"
+                  stroke="#C9A96E"
+                  stroke-width="0.8"/>
+        </svg>
+    </div>
+
+    <h3 class="form-title">¿Tienes Alguna Pregunta?</h3>
+</div>
+
+<form id="appointmentForm" novalidate>
+
+    <div class="form-group">
+        <label class="form-label" for="name">Nombre Completo</label>
+
+        <div class="input-wrapper">
+            <input type="text"
+                   id="name"
+                   name="name"
+                   class="form-input"
+                   required
+                   autocomplete="name">
+
+            <span class="input-line"></span>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="form-label" for="email">Correo Electrónico</label>
+
+        <div class="input-wrapper">
+            <input type="email"
+                   id="email"
+                   name="email"
+                   class="form-input"
+                   required
+                   autocomplete="email">
+
+            <span class="input-line"></span>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="form-label" for="phone">WhatsApp</label>
+
+        <div class="input-wrapper">
+            <input type="tel"
+                   id="phone"
+                   name="phone"
+                   class="form-input"
+                   autocomplete="tel">
+
+            <span class="input-line"></span>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="form-label" for="message">¿Cómo Podemos Ayudarte?</label>
+
+        <div class="input-wrapper">
+            <textarea id="message"
+                      name="message"
+                      class="form-textarea"
+                      placeholder="¿Te interesa algún accesorio? ¿Deseas conocer disponibilidad, precios o envíos?"></textarea>
+
+            <span class="input-line"></span>
+        </div>
+    </div>
+
+    <button type="submit" class="btn-submit">
+        <span class="btn-shimmer"></span>
+        <span class="btn-text">Enviar Consulta</span>
+        <span class="btn-arrow">→</span>
+    </button>
+
+</form>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+    <div class="footer-glow"></div>
+<div class="container">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+
+            <p class="footer-logo">Vanidosas <em>Joyería</em></p>
+
+            <p class="footer-tagline">
+                Accesorios cuidadosamente seleccionados para mujeres que aman destacar su esencia, expresar su estilo y brillar en cada ocasión.
+            </p>
+
+            <div class="footer-contact-info">
+                <p>Popayán, Cauca · Colombia</p>
+                <p><a href="tel:+573128617338">+57 312 861 7338</a></p>
+                <p><a href="https://instagram.com/vanidadosas.joyeria" target="_blank">@vanidadosas.joyeria</a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-nav-group">
+
+            <div class="footer-column">
+                <h4 class="footer-column-title">Colecciones</h4>
+
+                <ul class="footer-links">
+                    <li><a href="#collections">Todos los Accesorios</a></li>
+                    <li><a href="#featured">Aretes</a></li>
+                    <li><a href="#collections">Collares</a></li>
+                    <li><a href="#collections">Novedades</a></li>
+                    <li><a href="#collections">Más Vendidos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4 class="footer-column-title">Vanidosas</h4>
+
+                <ul class="footer-links">
+                    <li><a href="#story">Nuestra Historia</a></li>
+                    <li><a href="#craftsmanship">Nuestra Esencia</a></li>
+                    <li><a href="#testimonials">Historias de Clientas</a></li>
+                    <li><a href="#contact">Contáctanos</a></li>
+                    <li><a href="#featured">Pieza Destacada</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4 class="footer-column-title">Síguenos</h4>
+
+                <div class="footer-social">
+
+                    <a href="https://instagram.com/vanidadosas.joyeria" target="_blank" class="social-link">
+                        <span class="social-icon">Ig</span>
+                        <span>Instagram</span>
+                    </a>
+
+                    <a href="https://wa.me/573128617338" target="_blank" class="social-link">
+                        <span class="social-icon">Wp</span>
+                        <span>WhatsApp</span>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-bottom-inner">
+
+            <p class="footer-copyright">
+                © 2026 Vanidosas Joyería · Todos los derechos reservados
+            </p>
+
+            <div class="footer-badges">
+                <span>Accesorios Seleccionados</span>
+                <span class="fb-dot">◆</span>
+
+                <span>Atención Personalizada</span>
+                <span class="fb-dot">◆</span>
+
+                <span>Envíos a toda Colombia</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</footer>
+
+<script src="templatemo-maison-doree.js"></script>
+</body>
+</html>
